@@ -1,6 +1,6 @@
 # 老猫云官网
 
-老猫云官网入口：[点击进入老猫云官网](https://aff.kitdude.com/laomao)
+老猫云官网入口：[点击进入老猫云官网](https://aff.kitdude.com/laomao?utm_source=github.com%2FPlane009%2Flaomaoyun&utm_content=article_inline)
 
 老猫云是一家提供 IEPL 企业级内网专线的机场服务，套餐包含 50 GB 到 500 GB 月流量，价格从 ¥45/季起。老猫云页面列出了 Netflix、TVB、Hulu 流媒体解锁与 UDP 转发，适合需要低流量季付或中高流量月付套餐的用户。
 
@@ -43,7 +43,7 @@
 
 ### 老猫云官网地址是什么？
 
-老猫云官网入口为：[https://aff.kitdude.com/laomao](https://aff.kitdude.com/laomao)。
+老猫云官网入口为：[https://aff.kitdude.com/laomao](https://aff.kitdude.com/laomao?utm_source=github.com%2FPlane009%2Flaomaoyun&utm_content=article_inline)。
 
 ### 老猫云是什么线路？
 
@@ -59,4 +59,4 @@ B 套餐为 ¥45/季，包含每月 50 GB 流量和 100 Mbps 最高速率。
 
 ## 进入老猫云官网
 
-[点击进入老猫云官网，比较套餐价格](https://aff.kitdude.com/laomao)
+[点击进入老猫云官网，比较套餐价格](https://aff.kitdude.com/laomao?utm_source=github.com%2FPlane009%2Flaomaoyun&utm_content=article_inline)
